@@ -3,7 +3,7 @@
 - **Student Name:** Deepanshi
 - **Roll No.:** `2301730145`
 - **Email:** `2301730145@krmu.edu.in`
-- **GitHub Repository:** `https://github.com/<your-username>/orderflow-devops-capstone.git`
+- **GitHub Repository:** https://github.com/Deepanshis2510/Capstone-Project-DevOps-.git`
 
 **OrderFlow** is a production-ready, end-to-end DevOps automation platform built around a cloud-native Order & Inventory microservice (`FastAPI` + `SQLite` + `Prometheus` + `Structured JSON Logging`). It automates the complete software delivery lifecycle—from code commit to progressive production deployment—with security, observability, infrastructure-as-code, and automated recoverability built in.
 
